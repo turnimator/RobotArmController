@@ -24,7 +24,7 @@
 #define DIR_1_PIN               14
 /*  RESET/EN: one pin per driver if you use enable.
  *  GPIO27 is free and safe on the 30-pin board.               */
-#define DRV_RESET_PIN           27
+#define DRV_RESET_PIN           4 /* active LOW */
 
 /* ---------------- TMC2209 #2 (joint 2) ---------- */
 #define STEP_2_PIN              26
@@ -42,9 +42,9 @@
 #define DIR_4_PIN               23
 
 /* ---------------- 74HC165 input expander -------- */
-#define HC165_LOAD_PIN          4       /* PL,  active LOW  */
-#define HC165_CLK_PIN           2       /* CP  — strapping pin, keep low at boot */
-#define HC165_DATA_PIN          15      /* Q7, input — strapping pin, add pull-down */
+#define HC165_LOAD_PIN          15       /* PL,  active LOW  */
+#define HC165_CLK_PIN           3       /*  */
+#define HC165_DATA_PIN          36      /*  */
 
 /* ---------------- Optional UART (NOT USED) ------ */
 /*  Kept only for documentation.  TX2 is GPIO17 on the 30-pin board. */
