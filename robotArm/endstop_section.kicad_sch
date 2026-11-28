@@ -2341,6 +2341,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 147.32) (xy 187.96 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2715b872-d389-47a8-ac5d-80a838e4579a")
+	)
+	(wire
+		(pts
 			(xy 168.91 115.57) (xy 168.91 87.63)
 		)
 		(stroke
@@ -3585,6 +3595,17 @@
 		)
 		(uuid "63a7bcb3-079d-4abe-adfd-cbb1d6f5f406")
 	)
+	(hierarchical_label "EN_DRV4"
+		(shape input)
+		(at 168.91 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "65a1079a-cd82-41f5-b9d3-3d1c4686a4c9")
+	)
 	(hierarchical_label "ES1S"
 		(shape input)
 		(at 49.53 106.68 180)
@@ -3596,16 +3617,16 @@
 		)
 		(uuid "6a1f2788-efe0-4581-8314-5be08dc0a474")
 	)
-	(hierarchical_label "ES3O"
+	(hierarchical_label "EN_DRV3"
 		(shape input)
-		(at 168.91 45.72 180)
+		(at 168.91 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "7de15b4d-6ed2-47b0-830e-f30c38c61d27")
+		(uuid "83db929c-2a24-4dd9-aa7b-0d127b2db704")
 	)
 	(hierarchical_label "USR2"
 		(shape input)
@@ -3661,17 +3682,6 @@
 			(justify right)
 		)
 		(uuid "8fbd1bc4-b590-45c2-ba8b-662000dfe949")
-	)
-	(hierarchical_label "ES0O"
-		(shape input)
-		(at 168.91 38.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9733577c-a4ab-45b0-9b98-130b91cadc28")
 	)
 	(hierarchical_label "USR3"
 		(shape input)
@@ -3805,9 +3815,20 @@
 		)
 		(uuid "d0747bfa-9be2-49b8-9ae5-55d58d7a6765")
 	)
-	(hierarchical_label "ES2O"
+	(hierarchical_label "EN_DRV1"
 		(shape input)
-		(at 168.91 43.18 180)
+		(at 168.91 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d76d7c51-1b3f-42a9-a897-1e1f3bf1fa32")
+	)
+	(hierarchical_label "EN_DRV2"
+		(shape input)
+		(at 168.91 40.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3859,17 +3880,6 @@
 			(justify left)
 		)
 		(uuid "f4973857-a87c-4cea-9267-a46c70eee40b")
-	)
-	(hierarchical_label "ES1O"
-		(shape input)
-		(at 168.91 40.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ff18979b-ccf3-465d-90f3-19d2049983fc")
 	)
 	(symbol
 		(lib_id "Device:LED")
@@ -5046,6 +5056,72 @@
 			(project "robotArm"
 				(path "/2399e635-99e5-4c68-b15d-029da92e05c5/53d6a52a-a3fe-4444-a662-369946bee15e"
 					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 187.96 156.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f6e9712-d96b-492e-9e37-fe6aff356702")
+		(property "Reference" "#PWR06"
+			(at 187.96 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 187.96 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.96 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 187.96 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1c9fafae-ae65-49bd-a5b3-dd5de64d3f2c")
+		)
+		(instances
+			(project "robotArm"
+				(path "/2399e635-99e5-4c68-b15d-029da92e05c5/53d6a52a-a3fe-4444-a662-369946bee15e"
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)

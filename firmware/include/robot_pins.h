@@ -43,7 +43,7 @@
 
 /* ---------------- 74HC165 input expander -------- */
 #define HC165_LOAD_PIN          15       /* PL,  active LOW  */
-#define HC165_CLK_PIN           3       /*  */
+#define HC165_CLK_PIN           5       /*  */
 #define HC165_DATA_PIN          36      /*  */
 
 /* ---------------- Optional UART (NOT USED) ------ */

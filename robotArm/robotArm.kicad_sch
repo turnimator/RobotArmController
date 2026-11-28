@@ -10719,7 +10719,7 @@
 				)
 			)
 		)
-		(property "Value" "END EFFECTOR"
+		(property "Value" "GPIOS"
 			(at 182.88 74.93 0)
 			(effects
 				(font
@@ -10733,7 +10733,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" "~"
